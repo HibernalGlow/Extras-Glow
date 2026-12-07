@@ -1,10 +1,10 @@
 {
-    "version": "4.20.2",
+    "version": "4.21.1",
     "description": "All-In-One Native Local Development Environment for Windows, macOS & Linux. Docker alternative for PHP, Node.js, Python and more",
     "homepage": "https://github.com/xpf0000/FlyEnv",
     "license": "BSD-3-Clause",
-    "url": "https://github.com/xpf0000/FlyEnv/releases/download/v4.20.2/FlyEnv-Setup-4.20.2.exe",
-    "hash": "fa41ed34b42a2dc4925381ab7c1299f4d72a5ae44825ec43acb9d301aacd1707",
+    "url": "https://github.com/xpf0000/FlyEnv/releases/download/v4.21.1/FlyEnv-Setup-4.21.1.exe",
+    "hash": "b2863ffca360e677007c7b8ad2c3b94775bb5d7de020277eefb09495a75356cc",
     "depends": "7zip",
     "installer": {
         "script": [
