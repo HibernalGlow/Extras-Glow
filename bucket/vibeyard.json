@@ -1,12 +1,12 @@
 {
-    "version": "0.3.8",
+    "version": "0.3.11",
     "description": "IDE for managing multiple AI coding agent sessions, projects, and workspaces",
     "homepage": "https://github.com/elirantutia/vibeyard",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/elirantutia/vibeyard/releases/download/v0.3.8/Vibeyard-0.3.8.exe#/Vibeyard.exe",
-            "hash": "2980fe74fed2708a690c9fb7b03f44ec62feda1866f3372f1f7ee3450bb198f5"
+            "url": "https://github.com/elirantutia/vibeyard/releases/download/v0.3.11/Vibeyard-0.3.11.exe#/Vibeyard.exe",
+            "hash": "ba5ea61a82cf3b7b3b1f9b89f727506fcbf379a4113d8608360a6106940d1d38"
         }
     },
     "bin": "Vibeyard.exe",
