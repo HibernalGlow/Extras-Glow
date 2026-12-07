@@ -1,13 +1,13 @@
 {
-    "version": "0.67.17",
+    "version": "0.70.1",
     "description": "A multi-model AI agent desktop client — connect any AI provider, extend with MCP & skills. Built with Electron + Next.js",
     "homepage": "https://www.codepilot.sh/",
     "license": "BUSL-1.1",
     "depends": "7zip",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/op7418/CodePilot/releases/download/v0.67.17/CodePilot.Setup.0.67.17.exe",
-            "hash": "bb58c565a339e92db87b85fb0d9f04b649f8ad420ca188d895161ef5734f4185"
+            "url": "https://github.com/op7418/CodePilot/releases/download/v0.70.1/CodePilot.Setup.0.70.1.exe",
+            "hash": "21ead4d1825b6061d135ab2e4546c86b1e100f57fcfad49039cb7ff62b2b2aa1"
         }
     },
     "installer": {
