@@ -1,12 +1,12 @@
 {
-    "version": "2.6.10",
+    "version": "2.9.7",
     "description": "Enhanced launcher and manager for Codex App.",
     "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.6.10/CodexPlusPlus-2.6.10-windows-x64-setup.exe",
-            "hash": "ebec3ca84a863314a4413f457e6c7a6a2b1d47211664519b74de1490e1410b29"
+            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.7/CodexPlusPlus-2.9.7-windows-x64-setup.exe",
+            "hash": "5a8f0076088395d950ee5b12805863d9032224bdcb0e3be1b992714f0f6f4ce4"
         }
     },
     "depends": "7zip",
