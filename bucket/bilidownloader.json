@@ -1,10 +1,10 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "超级好用简洁的 GUI BiliBili 视频下载器 (Bilibili video downloader with GUI)",
     "homepage": "https://github.com/Majjcom/BiliDownloader",
     "license": "MIT",
-    "url": "https://github.com/Majjcom/BiliDownloader/releases/download/1.4.0/BiliDownloader1.4.0_Portable312.7z",
-    "hash": "ab6267729623985d5efb75e8fd860a56d1f7bb2a9dbb2ae32c2c3a44d13c470f",
+    "url": "https://github.com/Majjcom/BiliDownloader/releases/download/1.5.0/BiliDownloader1.5.0_Portable312.7z",
+    "hash": "81a320a627153294c84460b647182e72df241d6e42d613fc3e3d4340fdaf30d9",
     "extract_dir": "BiliDownloaderPortable",
     "bin": "BiliDownloader.exe",
     "shortcuts": [
