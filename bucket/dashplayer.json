@@ -1,10 +1,10 @@
 {
-    "version": "6.16.0",
+    "version": "6.28.0",
     "description": "为英语学习者量身打造的视频播放器",
     "homepage": "https://github.com/solidSpoon/DashPlayer",
     "license": "MIT",
-    "url": "https://github.com/solidSpoon/DashPlayer/releases/download/v6.16.0/DashPlayer-6.16.0.setup.exe",
-    "hash": "9cb3dd33631804154b0b83c7e06c3c604028ad37b095579a4eb54d14dc8fb08d",
+    "url": "https://github.com/solidSpoon/DashPlayer/releases/download/v6.28.0/DashPlayer-6.28.0.setup.exe",
+    "hash": "72326f13d1949f15f21606747742070e1f2455586b2cfb582b5717fbeac5d1b5",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
