@@ -1,10 +1,10 @@
 {
-    "version": "31.11.0",
+    "version": "31.12.0",
     "description": "FFmpeg-based automated video editor with smart silence detection and speed changes",
     "homepage": "https://github.com/WyattBlue/auto-editor",
     "license": "MIT",
-    "url": "https://github.com/WyattBlue/auto-editor/releases/download/31.11.0/auto-editor-windows-x86_64.exe",
-    "hash": "2adae0f8020d23de491357f7d79215365720d67b8722204eaca2ae33876c88fa",
+    "url": "https://github.com/WyattBlue/auto-editor/releases/download/31.12.0/auto-editor-windows-x86_64.exe",
+    "hash": "f4f63ff26b92b4d725195d333478dfdc3d76ea82eec8ec888ff3902cef9bb174",
     "bin": [
         [
             "auto-editor-windows-x86_64.exe",
