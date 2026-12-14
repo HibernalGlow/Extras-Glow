@@ -1,12 +1,12 @@
 {
-    "version": "0.106.0",
+    "version": "0.108.0",
     "description": "Kandev Desktop - desktop client for the AI Kanban & Development Environment",
     "homepage": "https://github.com/kdlbs/kandev",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdlbs/kandev/releases/download/v0.106.0/kandev-desktop-windows-x64-Kandev_0.106.0_x64-setup.exe",
-            "hash": "ddfd325418a6bbb8b77ab436cd673e70029ef5b8abdfc1d0e8b96fdc0b512b01"
+            "url": "https://github.com/kdlbs/kandev/releases/download/v0.108.0/kandev-desktop-windows-x64-Kandev_0.108.0_x64-setup.exe",
+            "hash": "74a6781c62374ba738617314c1d282fb03e73abed9861e2edd37015b85746dc7"
         }
     },
     "depends": "7zip",
