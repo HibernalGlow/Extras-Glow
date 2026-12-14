@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0",
+    "version": "0.8.0",
     "description": "Desktop workbench for the Pi coding agent",
     "homepage": "https://github.com/heyhuynhgiabuu/openpi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/heyhuynhgiabuu/openpi/releases/download/v0.3.0/OpenPi-0.3.0-x64.exe#/dl.7z",
-            "hash": "f2415e29de5d103ae16b5409f75c096617bac21f6b5ccbaefaeeb44cabec0b55"
+            "url": "https://github.com/heyhuynhgiabuu/openpi/releases/download/v0.8.0/OpenPi-0.8.0-x64.exe#/dl.7z",
+            "hash": "b6effc038f6da864da57813f7640a2b40c78f1d4434af733f01328fa8110833f"
         }
     },
     "pre_install": [
