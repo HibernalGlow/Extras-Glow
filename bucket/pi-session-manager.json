@@ -1,10 +1,10 @@
 {
-    "version": "0.9.4",
+    "version": "0.9.5",
     "description": "A local-first workbench for browsing, searching, and resuming Pi AI coding sessions",
     "homepage": "https://dwsy.github.io/pi-session-manager/",
     "license": "MIT",
-    "url": "https://github.com/Dwsy/pi-session-manager/releases/download/v0.9.4/Pi.Session.Manager_0.9.4_x64-setup.exe",
-    "hash": "cd19631a0a95ae7506932ced586b5dc72cbf4ec1accdb7a19436fbfb77bfb120",
+    "url": "https://github.com/Dwsy/pi-session-manager/releases/download/v0.9.5/Pi.Session.Manager_0.9.5_x64-setup.exe",
+    "hash": "b51b4fb65138c17602ddcd484b39abc25f05f3939d1c9d3903f8285f1d7a5d21",
     "installer": {
         "script": [
             "7z x \"$dir\\$fname\" -o\"$dir\" -y",
