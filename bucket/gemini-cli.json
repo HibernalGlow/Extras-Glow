@@ -1,12 +1,12 @@
 {
-    "version": "0.73.0",
+    "version": "0.74.1",
     "description": "Gemini CLI - A command-line interface for Google's Gemini AI models",
     "homepage": "https://github.com/google-gemini/gemini-cli#readme",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://mirrors.cloud.tencent.com/npm/@google/gemini-cli/-/gemini-cli-0.73.0.tgz",
-            "hash": "e0353318f007d18db3f66033f24d918e0b106ee1b19b904388117cfab06194d0"
+            "url": "https://mirrors.cloud.tencent.com/npm/@google/gemini-cli/-/gemini-cli-0.74.1.tgz",
+            "hash": "12d15ca4ec5e94022ef7a82ea18328beb3c785d3cdb5fc1c42504f84bf2ae412"
         }
     },
     "extract_dir": "package",
