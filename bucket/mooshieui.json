@@ -1,12 +1,12 @@
 {
-    "version": "2.4.27",
+    "version": "2.4.30",
     "description": "MooshieUI: A modern, beginner-friendly desktop frontend for ComfyUI built with Tauri",
     "homepage": "https://github.com/Mooshieblob1/MooshieUI",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mooshieblob1/MooshieUI/releases/download/v2.4.27/MooshieUI_2.4.27_x64-setup.exe#/dl.7z",
-            "hash": "eb468c5be7d81532205fb4365df44c75f1f67cfe552234ed33814ee82a5d73af"
+            "url": "https://github.com/Mooshieblob1/MooshieUI/releases/download/v2.4.30/MooshieUI_2.4.30_x64-setup.exe#/dl.7z",
+            "hash": "097b3b9ade5d8834d4570d93a9626ba5d9c96eb5917d0db699c06e61dc0cb488"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Force -Recurse -ErrorAction SilentlyContinue",
