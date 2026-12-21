@@ -1,12 +1,12 @@
 {
-    "version": "0.108.0",
+    "version": "0.109.0",
     "description": "AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs",
     "homepage": "https://github.com/kdlbs/kandev",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdlbs/kandev/releases/download/v0.108.0/kandev-windows-x64.tar.gz",
-            "hash": "4dde964d4ee63dda84a907f8a82036ba66ba2cd64cc0f9e995dfc2f0e2dc4682"
+            "url": "https://github.com/kdlbs/kandev/releases/download/v0.109.0/kandev-windows-x64.tar.gz",
+            "hash": "b3f150d28725d7d2ad81984ec30d7ed84fff8632ebe661887481a68b43dbe8e8"
         }
     },
     "extract_dir": "kandev",
