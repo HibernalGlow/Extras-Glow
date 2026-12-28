@@ -1,12 +1,12 @@
 {
-    "version": "5.11.2",
+    "version": "5.12.1",
     "description": "A lightweight desktop client for Codex and GPT Mini",
     "homepage": "https://github.com/CoimgRain/Codex-Mini",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.11.2/GPTMini_v5.11.2_Windows_Setup.exe",
-            "hash": "377a765d9a5f37e874a99605a8b7d344d71e9933f85ce7656f8890984c8c84d7"
+            "url": "https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.1/GPTMini_v5.12.1_Windows_Setup.exe",
+            "hash": "34577946fb2ed2d5c246966d0594cb8a20ce946ffde7b86497aed301664c76e4"
         }
     },
     "installer": {
