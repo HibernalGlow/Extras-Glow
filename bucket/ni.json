@@ -1,12 +1,12 @@
 {
-    "version": "30.6.0",
+    "version": "30.7.0",
     "description": "Use the right package manager - A wrapper that automatically detects and uses the appropriate package manager (npm, yarn, pnpm, bun, deno)",
     "homepage": "https://github.com/antfu-collective/ni",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://mirrors.cloud.tencent.com/npm/@antfu/ni/-/ni-30.6.0.tgz",
-            "hash": "239e6b5c626cbb7405d5605e304504534b43c8a7584aeeba9a58e1a55caa1eb0"
+            "url": "https://mirrors.cloud.tencent.com/npm/@antfu/ni/-/ni-30.7.0.tgz",
+            "hash": "246e9538f799e04c0ab9860ae00178fd6ac1c31e21a12abbd943a3fc227f1ee9"
         }
     },
     "extract_dir": "package",
