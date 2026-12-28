@@ -1,12 +1,12 @@
 {
-    "version": "0.14.6",
+    "version": "0.16.0",
     "description": "Open-source desktop workbench for managing pi AI coding agent sessions across local projects — session history, Git integration, built-in terminal, model config and plugins",
     "homepage": "https://github.com/ayuayue/PiDeck",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ayuayue/PiDeck/releases/download/v0.14.6/PiDeck-0.14.6-win.zip",
-            "hash": "bb2831fda5f1e730d3dcdc7be86f9f57d218ef2adff7c25df1f9832289b0fe3a"
+            "url": "https://github.com/ayuayue/PiDeck/releases/download/v0.16.0/PiDeck-0.16.0-win.zip",
+            "hash": "889286f759b600b904bcc571564bcb069aee2c14458b1d6c0bed61ced9656ea5"
         }
     },
     "extract_to": "app",
